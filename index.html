@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en-KE">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8f6ee">
+  <title>Eyes on the Ground | Site visits in Tala &amp; Kangundo</title>
+  <meta name="description" content="Building a home in Machakos from abroad? Book a local construction progress visit, live WhatsApp walkthrough and same-day photo report.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Eyes on the Ground | See your build from anywhere">
+  <meta property="og:description" content="Live walkthroughs and dated photo reports for owners building around Tala and Kangundo, Kenya.">
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./booking.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="top">
+    <div class="wrap nav">
+      <a class="brand" href="./"><span class="mark" aria-hidden="true"></span>Eyes on the Ground</a>
+      <nav aria-label="Main">
+        <a href="#how">How it works</a>
+        <a href="#sample">Sample report</a>
+        <a class="nav-cta" href="#visit">Request a visit</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="wrap hero" aria-labelledby="hero-title">
+      <div class="hero-content">
+        <p class="location"><span class="pin" aria-hidden="true"></span>Tala &amp; Kangundo, Machakos</p>
+        <h1 id="hero-title">See your build<br><em>from anywhere.</em></h1>
+        <p class="intro">Building a home in Kenya while living abroad? Get a live walkthrough of your site, dated photos, and a clear same-day update.</p>
+        <div class="hero-actions">
+          <a class="button" href="#visit">Request a site visit</a>
+          <p><strong>KSh 4,500</strong> per local visit</p>
+        </div>
+      </div>
+      <figure class="hero-photo">
+        <img src="./machakos-site.jpg" alt="Illustration of a stone house under construction in a rural Machakos setting" width="1280" height="853" fetchpriority="high">
+        <figcaption>Illustrative construction photo</figcaption>
+      </figure>
+    </section>
+
+    <section class="how" id="how" aria-labelledby="how-title">
+      <div class="wrap">
+        <h2 id="how-title">How a visit works</h2>
+        <ol class="steps">
+          <li><h3>Tell us what to look for</h3><p>Share the site location, what you want to see, and who can meet us there.</p></li>
+          <li><h3>Join live on WhatsApp</h3><p>Walk through the site with us and ask to see specific areas as we go.</p></li>
+          <li><h3>Get your update that day</h3><p>Receive 8–12 dated photos and a one-page summary of what was visible during the visit.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="wrap sample" id="sample" aria-labelledby="sample-title">
+      <div class="sample-text">
+        <h2 id="sample-title">See what goes into a report</h2>
+        <p>Each report answers the questions you sent before the visit. On repeat visits, we photograph from the same spots so you can see what changed.</p>
+      </div>
+      <article class="paper" aria-label="Illustrative sample report">
+        <p class="paper-label">Sample report</p>
+        <h3>Roofing progress</h3>
+        <p class="paper-sub">Illustrative example for a house near Tala</p>
+        <dl>
+          <div><dt>Owner’s question</dt><dd>Is the roof fully sheeted?</dd></div>
+          <div><dt>What we saw</dt><dd>Sheets are installed on the front slope. The rear slope is still open.</dd></div>
+          <div><dt>What to ask your fundi</dt><dd>When is the rear slope scheduled for sheeting?</dd></div>
+        </dl>
+      </article>
+    </section>
+
+    <section class="booking" id="visit" aria-labelledby="visit-title">
+      <div class="wrap booking-grid">
+        <div>
+          <h2 id="visit-title">Request a site visit</h2>
+          <p class="booking-summary">Tell us where you’re building and what you’d like to see. We’ll agree on site access and a time for the walkthrough.</p>
+          <p class="rate">KSh 4,500 <span>per visit</span></p>
+          <p class="rate-note">Pilot rate for Tala and Kangundo.</p>
+        </div>
+        <form id="visit-request">
+          <label for="site-location">Site location</label>
+          <input id="site-location" name="location" type="text" placeholder="e.g. Tala, near the market" required maxlength="160">
+          <label for="site-question">What would you like to see?</label>
+          <textarea id="site-question" name="question" rows="3" placeholder="e.g. Show me how much of the roof is covered." required maxlength="600"></textarea>
+          <button class="button button-light" type="submit">Continue on WhatsApp</button>
+          <p class="form-note">Review and send your message in WhatsApp. We’ll confirm your visit there.</p>
+          <p class="form-status" id="request-status" role="status" hidden></p>
+          <noscript><p class="form-note">Enable JavaScript to prepare your visit request.</p></noscript>
+        </form>
+      </div>
+    </section>
+
+    <section class="wrap faq" aria-labelledby="faq-title">
+      <h2 id="faq-title">Questions before you book</h2>
+      <div>
+        <details><summary>What if I can’t join the live call?</summary><p>Tell us when arranging the visit. We can send a recorded walkthrough along with the photos and report.</p></details>
+        <details><summary>Can I book regular updates?</summary><p>Yes. Ask for another visit at your next milestone or arrange repeat visits while work is underway.</p></details>
+        <details><summary>What does the visit cover?</summary><p>We document visible progress in the areas we can access. For a structural assessment or sign-off, arrange a separate visit with a registered engineer.</p></details>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap footer-inner">
+      <a class="brand" href="./"><span class="mark" aria-hidden="true"></span>Eyes on the Ground</a>
+      <p>Tala &amp; Kangundo, Machakos County, Kenya</p>
+    </div>
+  </footer>
+</body>
+</html>
